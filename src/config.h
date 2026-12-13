@@ -23,7 +23,7 @@
 
 namespace CSGCConfig
 {
-    constexpr uint32_t kAppIdOverride = 4465480;
+    constexpr uint32_t kAppIdOverride = 730;
 
     inline std::string TrimStr(const char* s)
     {
